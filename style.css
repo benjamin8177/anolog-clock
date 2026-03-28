@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background: #1e1e2f;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.back-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+.clock-container {
+    background: #2a2a3c;
+    border-radius: 50%;
+    padding: 20px;
+    box-shadow: inset 5px 5px 15px rgba(0,0,0,0.5), inset -5px -5px 15px rgba(255,255,255,0.05),
+                15px 15px 30px rgba(0,0,0,0.4), -15px -15px 30px rgba(255,255,255,0.03);
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    position: relative;
+    background: #1e1e2f;
+    box-shadow: inset 10px 10px 20px rgba(0,0,0,0.5), inset -10px -10px 20px rgba(255,255,255,0.05);
+}
+
+.number {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #a0a0b0;
+    padding: 10px;
+}
+
+.number1 { transform: rotate(30deg); } .number1::after { content: '1'; transform: rotate(-30deg); display: block; }
+.number2 { transform: rotate(60deg); } .number2::after { content: '2'; transform: rotate(-60deg); display: block; }
+.number3 { transform: rotate(90deg); } .number3::after { content: '3'; transform: rotate(-90deg); display: block; }
+.number4 { transform: rotate(120deg); } .number4::after { content: '4'; transform: rotate(-120deg); display: block; }
+.number5 { transform: rotate(150deg); } .number5::after { content: '5'; transform: rotate(-150deg); display: block; }
+.number6 { transform: rotate(180deg); } .number6::after { content: '6'; transform: rotate(-180deg); display: block; }
+.number7 { transform: rotate(210deg); } .number7::after { content: '7'; transform: rotate(-210deg); display: block; }
+.number8 { transform: rotate(240deg); } .number8::after { content: '8'; transform: rotate(-240deg); display: block; }
+.number9 { transform: rotate(270deg); } .number9::after { content: '9'; transform: rotate(-270deg); display: block; }
+.number10 { transform: rotate(300deg); } .number10::after { content: '10'; transform: rotate(-300deg); display: block; }
+.number11 { transform: rotate(330deg); } .number11::after { content: '11'; transform: rotate(-330deg); display: block; }
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    border-radius: 10px;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.hour {
+    width: 6px;
+    height: 70px;
+    background: #fff;
+}
+
+.minute {
+    width: 4px;
+    height: 100px;
+    background: #a0a0b0;
+}
+
+.second {
+    width: 2px;
+    height: 110px;
+    background: #e74c3c;
+    z-index: 15;
+}
+
+.center-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 14px;
+    height: 14px;
+    background: #e74c3c;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
